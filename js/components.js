@@ -767,6 +767,8 @@
     const closeBtn  = document.getElementById('search-close-btn');
     const input     = document.getElementById('search-input');
     const results   = document.getElementById('search-results');
+    const mobileSearchForm = document.getElementById('mobile-search-form');
+    const mobileSearchInput = document.getElementById('mobile-search-input');
 
     if (!toggleBtn || !overlay || !input || !results) return;
 
@@ -788,7 +790,8 @@
     function closeSearch() {
       overlay.hidden = true;
       overlay.classList.remove('is-open');
-      document.body.style.overflow = '';
+      const mobileNav = document.getElementById('mobile-nav');
+      document.body.style.overflow = mobileNav && mobileNav.classList.contains('is-open') ? 'hidden' : '';
       toggleBtn.setAttribute('aria-expanded', 'false');
       input.value = '';
       results.innerHTML = '';
@@ -797,6 +800,20 @@
     toggleBtn.onclick = openSearch;
     if (closeBtn) closeBtn.onclick = closeSearch;
     if (backdrop) backdrop.onclick = closeSearch;
+
+    if (mobileSearchForm && mobileSearchInput) {
+      mobileSearchForm.onsubmit = function (e) {
+        e.preventDefault();
+        const query = mobileSearchInput.value.trim();
+        if (!query) {
+          mobileSearchInput.focus();
+          return;
+        }
+        input.value = query;
+        openSearch();
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      };
+    }
 
     if (!searchEscapeBound) {
       document.addEventListener('keydown', function (e) {

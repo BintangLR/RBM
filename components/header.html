@@ -100,6 +100,14 @@
     </div>
   </div>
   <a href="{{BASE}}pages/kontak.html" data-active-pages="kontak.html">Kontak</a>
+  <form class="mobile-nav__search" id="mobile-search-form" role="search">
+    <label class="sr-only" for="mobile-search-input">Cari informasi, program, atau artikel</label>
+    <svg class="mobile-nav__search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+    <input id="mobile-search-input" name="q" type="search" placeholder="Cari informasi, program, atau artikel..." autocomplete="off">
+    <button type="submit" aria-label="Cari">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+    </button>
+  </form>
   <div class="mobile-nav-lang-row inline-style-002">
     <span class="inline-style-003">Bahasa</span>{{LANG_SELECTOR_MOBILE}}
   </div>
