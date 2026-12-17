@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <clipPath id="c">
+    <circle cx="50" cy="50" r="50"/>
+  </clipPath>
+  <g clip-path="url(#c)">
+    <!-- Blue background -->
+    <rect x="0" y="0" width="100" height="100" fill="#012169"/>
+    <!-- White diagonal cross (St. Andrew's) -->
+    <line x1="0" y1="0" x2="100" y2="100" stroke="#FFFFFF" stroke-width="20"/>
+    <line x1="100" y1="0" x2="0" y2="100" stroke="#FFFFFF" stroke-width="20"/>
+    <!-- Red diagonal cross (St. Patrick's) -->
+    <line x1="0" y1="0" x2="100" y2="100" stroke="#C8102E" stroke-width="12"/>
+    <line x1="100" y1="0" x2="0" y2="100" stroke="#C8102E" stroke-width="12"/>
+    <!-- White horizontal/vertical cross (St. George's outline) -->
+    <rect x="40" y="0" width="20" height="100" fill="#FFFFFF"/>
+    <rect x="0" y="40" width="100" height="20" fill="#FFFFFF"/>
+    <!-- Red horizontal/vertical cross (St. George's) -->
+    <rect x="43" y="0" width="14" height="100" fill="#C8102E"/>
+    <rect x="0" y="43" width="100" height="14" fill="#C8102E"/>
+  </g>
+  <circle cx="50" cy="50" r="49.5" fill="none" stroke="#E0E0E0" stroke-width="1"/>
+</svg>

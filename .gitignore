@@ -1,5 +1,7 @@
-# Media and other binary assets are managed outside GitHub.
-/assets/
+# Video files remain managed outside GitHub until a deployment storage strategy is selected.
+/assets/video/
+
+# Image assets are referenced by the deployed static site and must be versioned.
 
 # Local source image collection, if present in this project.
 /Foto/
